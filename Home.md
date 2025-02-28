@@ -29,5 +29,4 @@
 
 # Les cahiers de la modélisation
 
-
 [Les Cahiers de la modélisation - Introduction](https://www.youtube.com/watch?v=qYdELCUqLU4)
