@@ -1,8 +1,10 @@
 # La Formation
 Comment se former, apprendre et se perfectionner sur Power BI?
 
+## Introduction
 [Introduction](https://www.youtube.com/watch?v=SJ8R5zB9o7o)
 
+## Interviews
 [Médryl VATY](https://www.youtube.com/watch?v=uxoq9h5RTYU)
 
 [Arnaud GASTELBLUM](https://www.youtube.com/watch?v=dQBEhcFSSWE)
@@ -10,8 +12,11 @@ Comment se former, apprendre et se perfectionner sur Power BI?
 [Sylvain Charlety](https://www.youtube.com/watch?v=M4s1qswSQJE)
 
 [Charles-Henry Sauget](https://www.youtube.com/watch?v=22PwSLahfu4)
+
 [Anastasia SALARY](https://www.youtube.com/watch?v=WWc-EjwltRc)
+
 [Carole Cazenavette](https://www.youtube.com/watch?v=XPYDrOmrhH8)
+
 [Les Orgas du Club Power BI](https://www.youtube.com/watch?v=8EK-a9Zpzlc)
 
 
