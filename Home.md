@@ -1,7 +1,6 @@
 # Table des matières
-[Link Text](#La-Formation)
-
-[Link Text](#Les-cahiers-de-la-modélisation)
+* [La Formation](#La-Formation)
+* [Les Cahiers de la modélisation](#Les-cahiers-de-la-modélisation)
 
 # La Formation
 > [!NOTE]
