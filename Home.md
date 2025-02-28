@@ -4,7 +4,8 @@
 
 # La Formation
 ```
-Découvrez les parcours d’apprentissage de différents intervenants à travers leurs vidéos. Ils partagent leur expérience, leurs méthodes et leurs conseils pour progresser efficacement sur Power BI, du niveau débutant à expert.
+Découvrez les parcours d’apprentissage de différents intervenants à travers leurs vidéos. 
+Ils partagent leur expérience, leurs méthodes et leurs conseils pour progresser efficacement sur Power BI, du niveau débutant à expert.
 ```
 
 ## Introduction
