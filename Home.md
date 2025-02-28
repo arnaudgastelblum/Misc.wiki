@@ -1,5 +1,6 @@
 # La Formation
-Comment se former, apprendre et se perfectionner sur Power BI?
+> [!NOTE]
+> Comment se former, apprendre et se perfectionner sur Power BI?
 
 ## Introduction
 [Introduction](https://www.youtube.com/watch?v=SJ8R5zB9o7o)
