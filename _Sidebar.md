@@ -1,1 +1,0 @@
-[Youtube Club Power BI](https://www.youtube.com/@clubpowerbi/videos)
